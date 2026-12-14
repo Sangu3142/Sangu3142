@@ -1,3 +1,5 @@
+<p align="center"><a href="https://github.com/Sangu3142/AgriScout.Zm"><img src="https://raw.githubusercontent.com/Sangu3142/AgriScout.Zm/main/docs/images/agriscout_banner.png" alt="AgriScout.Zm: an offline AI robot that spots spoiled produce and dry soil for smallholder farmers" width="100%"></a></p>
+
 ## Hi, I'm Sangulukani (Sangu) Musukwa
 
 Computer Science student at the University of Lusaka, Zambia. I build software that works for real Zambian users: **offline, on low-cost hardware, and in local languages.**
